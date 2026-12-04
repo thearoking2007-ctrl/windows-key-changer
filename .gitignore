@@ -1,0 +1,7 @@
+*.exe
+!releases/
+!releases/*.exe
+.vs/
+bin/
+obj/
+Thumbs.db
